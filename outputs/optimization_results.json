@@ -1,0 +1,66 @@
+{
+  "data": "simulated costs and demand",
+  "baseline_monthly_cost_inr": 7627948,
+  "optimised_monthly_cost_inr": 6726087,
+  "saving_pct": 11.8,
+  "saving_crore_per_year": 1.08,
+  "hubs_open": [
+    "Ranchi_Hub",
+    "Dankuni_Hub"
+  ],
+  "longest_delivery_km": 551,
+  "cost_breakdown": {
+    "baseline": {
+      "fixed_rent": 3200000,
+      "handling": 685600,
+      "primary_freight": 2164545,
+      "secondary_freight": 1577803
+    },
+    "optimised": {
+      "fixed_rent": 1160000,
+      "handling": 654500,
+      "primary_freight": 731438,
+      "secondary_freight": 4180149
+    }
+  },
+  "lead_time_sensitivity": [
+    {
+      "max_days": 1,
+      "hubs": [
+        "Ranchi_Hub",
+        "Dankuni_Hub",
+        "Bhubaneswar_Hub",
+        "Siliguri_Hub"
+      ],
+      "status": "Optimal",
+      "saving_pct": 6.2
+    },
+    {
+      "max_days": 1.5,
+      "hubs": [
+        "Ranchi_Hub",
+        "Dankuni_Hub"
+      ],
+      "status": "Optimal",
+      "saving_pct": 11.8
+    },
+    {
+      "max_days": 2,
+      "hubs": [
+        "Ranchi_Hub",
+        "Dankuni_Hub"
+      ],
+      "status": "Optimal",
+      "saving_pct": 11.8
+    },
+    {
+      "max_days": null,
+      "hubs": [
+        "Ranchi_Hub",
+        "Dankuni_Hub"
+      ],
+      "status": "Optimal",
+      "saving_pct": 11.8
+    }
+  ]
+}
